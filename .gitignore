@@ -1,0 +1,15 @@
+# R session and history files
+.Rhistory
+.RData
+.Ruserdata
+
+# RStudio project files
+.Rproj.user/
+*.Rproj
+
+# Operating system metadata
+.DS_Store
+Thumbs.db
+
+# Editor backup files
+*~
