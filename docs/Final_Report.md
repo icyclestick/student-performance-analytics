@@ -209,10 +209,10 @@ The group worked on separate feature branches and submitted Pull Requests for re
 | ---: | --- | --- | --- | --- |
 | #1 | `AlidioAisaiah` → `main` | A. Alidio | `main.R` menu, CSV I/O, scaffold, module stubs, README | Merged |
 | #2 | `FulleroAshley` → `main` | A. Fullero | `crud_create_read.R` (validation, Create, Read) | Merged |
-| #3 | `VelascoJyeshua` → `main` | J. Velasco | `analytics_viz.R`, exported charts, final report | Open |
-| #4 | `NatabaJenPatrick` → `main` | J. P. Nataba | `crud_filter_update_delete.R` (Filter, Update, Delete) | Open |
+| #3 | `VelascoJyeshua` → `main` | J. Velasco | `analytics_viz.R`, exported charts, final report | Merged |
+| #4 | `NatabaJenPatrick` → `main` | J. P. Nataba | `crud_filter_update_delete.R` (Filter, Update, Delete) | Merged |
 
-Because the open PRs were intentionally kept open, the full set of updates from PR #2 and the open PR #4 (plus PR #3) was applied to the group fork's `main` branch for final integration testing and report assembly. Merge conflicts: none occurred during this integration because PR #4 modifies only `crud_filter_update_delete.R` and PR #3 modifies only `analytics_viz.R`, output charts, and report files.
+All four Pull Requests (PR #1–#4) have been merged into `main`. Merge conflicts: none occurred during integration because PR #2 modifies only `crud_create_read.R`, PR #4 modifies only `crud_filter_update_delete.R`, and PR #3 modifies only `analytics_viz.R`, output charts, and report files.
 
 **Merge-conflict exercise:** The planned intentional conflict exercise targets the shared menu title/option-label section in `main.R` on the `AlidioAisaiah` and `NatabaJenPatrick` branches.
 

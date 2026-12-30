@@ -271,7 +271,7 @@ update_student_grades <- function(records) {
     current$FinalExamGrade
   }
 
-  new_average <- (new_midterm * 0.40) + (new_final * 0.60)
+  new_average <- round((new_midterm * 0.40) + (new_final * 0.60), 2)
   new_remarks <- if (new_average >= 75.00) "Passed" else "Failed"
 
   updated <- records
